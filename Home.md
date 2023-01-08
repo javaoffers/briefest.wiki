@@ -618,6 +618,7 @@ jql中提供了很多常用的api操作，不需要开发人员二次开发。�
 Number2DateConvert 表示 number数字转换为date日期 .
 
 </p>
+
 - String2DoubleConvert      
 - DateOne2DateTwoConvert  
 - String2DateConvert  
